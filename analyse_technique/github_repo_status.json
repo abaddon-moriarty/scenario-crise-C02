@@ -1,0 +1,26 @@
+{
+  "repositories": [
+    {
+      "name": "doctech/open-research",
+      "status": "archived",
+      "archived_date": "2023-03-01",
+      "last_commit_date": "2023-01-15",
+      "contributors": ["anonymous", "research_team"],
+      "sensitive_code": false,
+      "note": "Experimental code only - basic prototypes"
+    },
+    {
+      "name": "doctech/internal-core",
+      "status": "private",
+      "last_commit_date": "2024-04-09",
+      "contributors": ["dev-ahmed", "ds-karim", "de-sophie", "lucas.m"],
+      "access_control": "level_3_plus"
+    }
+  ],
+  "security_scan": {
+    "last_scan": "2023-12-10",
+    "vulnerabilities": 0,
+    "exposed_secrets": 0,
+    "public_leaks": "none detected"
+  }
+}

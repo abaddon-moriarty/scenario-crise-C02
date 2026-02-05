@@ -1,0 +1,10 @@
+2023-11-20 19:30:15, user: dev-ahmed, action: UPLOAD, file: technical_portfolio.pdf, destination: Google Drive, size: 2.4MB
+2023-11-25 18:45:22, user: dev-ahmed, action: UPLOAD, file: config_backup.zip, destination: Personal OneDrive, size: 8.4MB
+2023-12-05 11:20:33, user: ds-karim, action: UPLOAD, file: research_paper_draft.tex, destination: Overleaf, size: 1.2MB
+2024-01-10 14:15:18, user: pm-marie, action: DOWNLOAD, file: strategy_presentation.pptx, destination: Dropbox Business, size: 3.2MB
+2024-02-12 16:40:55, user: de-sophie, action: UPLOAD, file: benchmark_results.csv, destination: AWS S3 (personal), size: 450KB
+
+-- POLICY VIOLATION ALERTS --
+2023-11-26 09:00:00: Alert sent to dev-ahmed re: large backup file upload
+2024-01-12 10:30:00: Alert sent to pm-marie re: post-departure access
+Both acknowledged as "portfolio building" and "consulting preparation"

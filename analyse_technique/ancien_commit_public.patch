@@ -1,0 +1,41 @@
+From a1b2c3d4e5f67890123456789abcdef01234567 Mon Sep 17 00:00:00 2001
+From: Anonymous <anonymous@doctech.com>
+Date: Sun, 15 Jan 2023 14:23:45 +0100
+Subject: [PATCH] Initial experiment with document classification
+
+---
+ experiments/basic_classifier.py | 25 +++++++++++++++++++++++++
+ 1 file changed, 25 insertions(+)
+ create mode 100644 experiments/basic_classifier.py
+
+diff --git a/experiments/basic_classifier.py b/experiments/basic_classifier.py
+new file mode 100644
+index 0000000..abc1234
+--- /dev/null
++++ b/experiments/basic_classifier.py
+@@ -0,0 +1,25 @@
++# Basic document classifier prototype
++# WARNING: This is experimental code only
++# Author: Research Team
++# Date: 2023-01-15
++
++import numpy as np
++from sklearn.ensemble import RandomForestClassifier
++
++def extract_features(document):
++    """Extract basic text features"""
++    # TODO: Implement proper feature extraction
++    return np.random.rand(100)
++
++def normalize_features(features):
++    """Simple normalization for early experiments"""
++    normalized = []
++    for feat in features:
++        # Basic standardization
++        normalized.append((feat - np.mean(features)) / np.std(features))
++    return np.array(normalized)
++
++class BasicClassifier:
++    def __init__(self):
++        self.model = RandomForestClassifier(n_estimators=100)
++    

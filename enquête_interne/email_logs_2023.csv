@@ -1,0 +1,8 @@
+message_id,date,sender,recipient,subject,has_attachment,attachment_size
+email_001,2023-11-20 18:45,ahmed.benali@doctech.com,personal@gmail.com,Documents techniques,true,2450000
+email_002,2023-10-15 14:30,karim.idrissi@doctech.com,research.partner@nlpco.com,Coffee meeting?,false,0
+email_003,2023-11-28 09:30,consultant.b@tech-partners.com,tech.lead@datarival.com,Architecture patterns discussion,false,0
+email_004,2024-01-05 14:30,marie.leroy@doctech.com,consulting@protonmail.com,Product strategy insights,true,1250000
+email_005,2023-12-01 09:15,hr@doctech.com,ahmed.benali@doctech.com,Exit interview scheduled,false,0
+email_006,2023-09-20 11:22,sophie.martin@doctech.com,fintech.recruiter@finance.com,CV and portfolio,true,4500000
+email_007,2023-11-15 11:20,consultant.b@tech-partners.com,ahmed.benali@doctech.com,Questions sur la configuration,false,0

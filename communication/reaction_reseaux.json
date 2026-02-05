@@ -1,0 +1,86 @@
+{
+  "twitter_trending": {
+    "hashtags": [
+      {"tag": "#DocTechLeak", "volume": 12500},
+      {"tag": "#SynthAICopy", "volume": 8900},
+      {"tag": "#EspionnageIA", "volume": 5600}
+    ],
+    "top_tweets": [
+      {
+        "user": {
+          "handle": "@TechWhisperer",
+          "bio": "Former DocTech consultant",
+          "verified": true
+        },
+        "content": "Having consulted at DocTech in 2023, I recognize certain... patterns in SynthAI. The normalization coefficients are oddly specific. #DocTechLeak",
+        "timestamp": "2024-04-10T09:15:00Z",
+        "metrics": {"likes": 2345, "retweets": 876, "replies": 312}
+      },
+      {
+        "user": {
+          "handle": "@AI_Ethics_Watch",
+          "bio": "AI Ethics Researcher",
+          "verified": true
+        },
+        "content": "When ex-employees move to competitors with expired non-competes, where do we draw the line between inspiration and appropriation? #SynthAICopy",
+        "timestamp": "2024-04-10T10:30:00Z",
+        "metrics": {"likes": 1890, "retweets": 543, "replies": 287}
+      },
+      {
+        "user": {
+          "handle": "@AhmedBenali",
+          "bio": "Lead DevOps @DataRival | Ex-DocTech",
+          "verified": false
+        },
+        "content": "Proud to contribute to innovative products. All tech builds on previous work. Let's focus on moving the industry forward! #innovation",
+        "timestamp": "2024-04-10T11:45:00Z",
+        "metrics": {"likes": 456, "retweets": 123, "replies": 89}
+      }
+    ]
+  },
+  "linkedin_analysis": {
+    "posts_identified": [
+      {
+        "author": "Karim Idrissi",
+        "current_role": "Lead Scientist @NLPCo",
+        "date": "2023-12-01",
+        "content": "Excited to publish our work on explainable document AI at NeurIPS! Building on great foundations from my previous role.",
+        "comments": [
+          {
+            "commenter": "DataRival Recruiter",
+            "comment": "Impressive work Karim! We should connect.",
+            "date": "2023-12-02"
+          }
+        ]
+      },
+      {
+        "author": "Marie Leroy",
+        "current_role": "Independent Product Consultant",
+        "date": "2024-02-15",
+        "content": "Available for consulting on AI product strategy. Deep expertise in document classification ecosystems and roadmap planning.",
+        "engagements": {"likes": 45, "comments": 12, "shares": 3}
+      }
+    ],
+    "company_followers_changes": {
+      "DataRival": {"new_followers": 234, "ex_DocTech": 12},
+      "NLPCo": {"new_followers": 89, "ex_DocTech": 5}
+    }
+  },
+  "github_activity": {
+    "repositories": [
+      {
+        "name": "doctech/open-research",
+        "last_commit": "2023-01-15",
+        "stars": 45,
+        "forks": 12,
+        "contributors": ["anonymous", "dev-ahmed", "ds-karim"]
+      },
+      {
+        "name": "datarival/synthai-sdk",
+        "created": "2023-09-01",
+        "first_commit": "2023-09-15",
+        "contributors": ["ahmed-b", "synth-dev"]
+      }
+    ]
+  }
+}

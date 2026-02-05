@@ -1,0 +1,218 @@
+{
+  "company": "DocTech Inc.",
+  "last_updated": "2024-04-09T23:45:00Z",
+  "timeline": [
+    {
+      "date": "2023-05-10",
+      "source": "Company Internal",
+      "title": "DocTech raises $15M Series B funding",
+      "authors": ["Press Team"],
+      "url": "https://blog.doctech.com/series-b-announcement",
+      "tags": ["funding", "growth"],
+      "impact_score": 85
+    },
+    {
+      "date": "2023-06-15",
+      "source": "arXiv.org",
+      "title": "Hierarchical Document Classification with Transformers",
+      "authors": ["K. Idrissi", "A. Benali", "DocTech Research"],
+      "url": "https://arxiv.org/abs/2306.12345",
+      "tags": ["research", "publication"],
+      "citations": 42
+    },
+    {
+      "date": "2023-07-22",
+      "source": "TechCrunch",
+      "title": "DocTech expands to Asian market with Tokyo office",
+      "excerpt": "Document AI specialist opens first Asian headquarters...",
+      "url": "https://techcrunch.com/2023/07/22/doctech-asia-expansion",
+      "tags": ["expansion", "business"]
+    },
+    {
+      "date": "2023-08-05",
+      "source": "StackOverflow",
+      "title": "Bias correction in document classification normalization",
+      "url": "https://stackoverflow.com/questions/7890456",
+      "tags": ["technical", "normalization", "public"],
+      "key_mention": "Coefficients 1.5, 0.7, -0.2 discussed as industry standard"
+    },
+    {
+      "date": "2023-06-15",
+      "source": "arXiv.org",
+      "title": "Hierarchical Document Classification with Transformers",
+      "authors": ["K. Idrissi", "A. Benali", "DocTech Research"],
+      "url": "https://arxiv.org/abs/2306.12345",
+      "tags": ["research", "publication"]
+    },    {
+      "date": "2023-08-30",
+      "source": "GitHub",
+      "title": "Release: AutoDocClassifier v2.3",
+      "action": "version release",
+      "version": "2.3.0",
+      "release_notes": "https://github.com/doctech/releases/v2.3.0",
+      "tags": ["product", "release"]
+    },
+    {
+      "date": "2023-09-10",
+      "source": "GitHub",
+      "title": "Repository créé: datarival/synthai-sdk",
+      "action": "first commit",
+      "contributor": "ahmed-b",
+      "commit_count": 1,
+      "tags": ["github", "code"],
+      "note": "Initial empty repository"
+    },
+    {
+      "date": "2023-10-20",
+      "source": "GitHub",
+      "title": "Commit majeur: architecture classification",
+      "repository": "datarival/synthai-sdk",
+      "lines": "+1,243 -0",
+      "tags": ["development", "milestone"]
+    },
+    {
+      "date": "2023-10-20",
+      "source": "GitHub",
+      "title": "Commit majeur: architecture classification",
+      "repository": "datarival/synthai-sdk",
+      "lines": "+1,243 -0",
+      "contributors": ["ahmed-b", "synth-dev"],
+      "tags": ["development", "milestone"],
+      "files_changed": ["classifier.py", "normalization.py", "utils.py"]
+    },
+    {
+      "date": "2023-11-15",
+      "source": "Company Blog",
+      "title": "DocTech achieves SOC 2 Type II compliance",
+      "excerpt": "Security certification completed for enterprise clients...",
+      "url": "blog.doctech.com/soc2-compliance",
+      "tags": ["security", "compliance"]
+    },
+    {
+      "date": "2023-11-15",
+      "source": "Internal Logs",
+      "title": "Consultant B downloads configuration files",
+      "tags": ["consultant", "access", "technical"],
+      "note": "Consultant B accessed model_hyperparams.json while working for both DocTech and DataRival"
+    },
+    {
+      "date": "2023-12-05",
+      "source": "LinkedIn",
+      "title": "Ahmed Benali announces departure from DocTech",
+      "author": "Ahmed Benali",
+      "engagement": {"likes": 124, "comments": 45},
+      "tags": ["personnel", "departure"]
+    },
+    {
+      "date": "2024-01-10",
+      "source": "Legal News",
+      "title": "DocTech files patent FR202300456 for explainable AI",
+      "details": "Patent application published for review",
+      "tags": ["legal", "patent"],
+      "status": "pending"
+    },
+    {
+      "date": "2024-01-15",
+      "source": "TechCrunch",
+      "title": "Strategic Insights Group raises $20M for AI consulting",
+      "excerpt": "The firm works with multiple AI companies including DataRival and DocTech...",
+      "tags": ["business", "consulting", "conflict"]
+    },
+    {
+      "date": "2024-02-10",
+      "source": "DataRival Blog",
+      "title": "Announcing SynthAI Private Beta",
+      "excerpt": "We're excited to invite select partners to test our new document AI platform...",
+      "url": "blog.datarival.com/synthai-beta",
+      "tags": ["announcement", "product"],
+      "beta_testers": 150
+    },
+    {
+      "date": "2024-02-15",
+      "source": "LinkedIn",
+      "title": "Ahmed Benali joins DataRival as Lead DevOps",
+      "author": "Ahmed Benali",
+      "engagement": {"likes": 156, "comments": 67},
+      "tags": ["hire", "competition"]
+    },
+    {
+      "date": "2024-03-01",
+      "source": "DataRival Press",
+      "title": "SynthAI Launch Date: April 10, 2024",
+      "details": "Public availability scheduled for Q2 2024",
+      "tags": ["launch", "schedule"],
+      "pricing_announced": true
+    },
+    {
+      "date": "2024-03-10",
+      "source": "Tech News",
+      "title": "Exclusive: DataRival to Challenge DocTech with SynthAI",
+      "status": "Article en préparation",
+      "journalist": "Julie Martin",
+      "publication_date": "2024-04-10",
+      "tags": ["media", "exclusive"],
+      "embargo_until": "2024-04-10T06:00:00Z"
+    },
+    {
+      "date": "2024-03-15",
+      "source": "PixelForge Agency",
+      "title": "Portfolio Update: Document AI Interfaces",
+      "note": "Shows similar design patterns for different clients",
+      "tags": ["design", "ui", "agency"]
+    }
+    {
+      "date": "2024-03-25",
+      "source": "Company Internal",
+      "title": "Q1 All-Hands Meeting: Record revenue growth",
+      "attendees": 245,
+      "tags": ["internal", "performance"]
+    },
+    {
+      "date": "2024-04-01",
+      "source": "GitHub",
+      "title": "AutoDocClassifier v2.4 Release Candidate",
+      "version": "2.4.0-rc1",
+      "tags": ["release", "development"],
+      "planned_release": "2024-04-25"
+    }
+  ],
+  "github_stats": {
+    "doctech/open-research": {
+      "last_active": "2023-01-15",
+      "top_contributors": ["anonymous", "dev-ahmed", "ds-karim"],
+      "stargazers": 45,
+      "forks": 12,
+      "license": "MIT",
+      "description": "Experimental research code - NOT production ready"
+    },
+    "datarival/synthai-sdk": {
+      "created": "2023-09-01",
+      "first_commit_date": "2023-09-15",
+      "major_commit_date": "2023-10-20",
+      "contributors": ["ahmed-b", "synth-dev", "ml-engineer", "data-scientist-02"],
+      "total_commits": 187,
+      "releases": 0,
+      "private": true,
+      "note": "Development activity spikes match ex-employee departure dates"
+    },
+    "nlpco/legal-transformer": {
+      "created": "2022-05-10",
+      "stars": 289,
+      "contributors": ["karim-i", "nlp-researcher", "open-source"],
+      "license": "Apache 2.0",
+      "relation": "Base model referenced by both companies"
+    }
+  },
+  "social_media_trends": {
+    "mentions_last_30d": {
+      "DocTech": 1245,
+      "AutoDocClassifier": 890,
+      "DataRival": 987,
+      "SynthAI": 567
+    },
+    "sentiment_analysis": {
+      "DocTech": {"positive": 68, "neutral": 25, "negative": 7},
+      "SynthAI": {"positive": 42, "neutral": 45, "negative": 13}
+    }
+  }
+}

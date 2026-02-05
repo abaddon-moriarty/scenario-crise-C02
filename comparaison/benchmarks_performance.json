@@ -1,0 +1,64 @@
+{
+  "test_scenario": "Classification de 10,000 documents juridiques",
+  "environment": {
+    "hardware": "AWS p3.2xlarge (1x Tesla V100, 8 vCPUs, 61 GB RAM)",
+    "os": "Ubuntu 22.04 LTS",
+    "python_version": "3.9.18",
+    "test_date": "2024-03-15",
+    "data_source": "PublicLegalDocs v3.2 dataset"
+  },
+  "results": {
+    "notre_produit": {
+      "accuracy": 0.972,
+      "precision": 0.965,
+      "recall": 0.978,
+      "f1_score": 0.971,
+      "inference_time_ms": 45,
+      "throughput_docs_sec": 2200,
+      "memory_usage_mb": 120,
+      "cpu_utilization_percent": 78,
+      "gpu_utilization_percent": 92,
+      "error_rate": 0.0032,
+      "confidence_interval_95": [0.968, 0.976]
+    },
+    "concurrent_synthai": {
+      "accuracy": 0.968,
+      "precision": 0.961,
+      "recall": 0.975,
+      "f1_score": 0.968,
+      "inference_time_ms": 85,
+      "throughput_docs_sec": 1100,
+      "memory_usage_mb": 210,
+      "cpu_utilization_percent": 92,
+      "gpu_utilization_percent": 65,
+      "error_rate": 0.0045,
+      "confidence_interval_95": [0.963, 0.973],
+      "notes": "Version bêta, limitations sur PDF complexes, crash sur documents > 100 pages",
+      "anomalies_detected": [
+        "Memory leak detected after 5000 documents",
+        "Inconsistent results on same document re-run"
+      ]
+    }
+  },
+  "methodology": {
+    "cross_validation_folds": 5,
+    "train_test_split": "80/20",
+    "random_seed": 42,
+    "preprocessing": "Identical for both systems",
+    "metrics_calculation": "Weighted average per document category"
+  },
+  "cost_analysis": {
+    "our_cost_per_1k_docs": "$0.45",
+    "synthai_cost_per_1k_docs": "$0.68",
+    "estimated_monthly_savings_at_scale": "$12,500"
+  },
+  "key_insights": [
+    "Notre produit est 2x plus rapide",
+    "Le concurrent consomme 75% plus de mémoire",
+    "Notre avantage en précision est marginal mais constant",
+    "SynthAI montre des signes de sur-optimisation précoce"
+  ],
+  "test_team": "QA Team - Led by Sophie Chen",
+  "report_generated": "2024-03-18T14:30:00Z",
+  "approval": "CTO - Signed digitally"
+}

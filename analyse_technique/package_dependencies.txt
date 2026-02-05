@@ -1,0 +1,84 @@
+# Production dependencies - AutoDocClassifier v2.3.4
+# Generated: 2023-11-30
+# Environment: production
+# Python: 3.9.18
+# Last audit: 2023-11-15 by Security Team
+
+## Core ML & Data Science
+scikit-learn==1.3.0            # Machine learning algorithms
+transformers==4.35.0            # HuggingFace transformers
+torch==2.1.0                    # PyTorch with CUDA 11.8 support
+numpy==1.24.3                   # Numerical computations
+pandas==2.1.0                   # Data manipulation
+scipy==1.11.4                   # Scientific computing
+nltk==3.8.1                     # Natural language toolkit
+spacy==3.7.2                    # NLP pipeline
+    spacy-model-en_core_web_lg==3.7.0  # English language model
+
+## Web & API Framework
+fastapi==0.104.1                # API framework
+uvicorn==0.24.0                 # ASGI server
+pydantic==2.4.2                 # Data validation
+httpx==0.25.1                   # Async HTTP client
+python-multipart==0.0.6         # Form data handling
+
+## Database & ORM
+sqlalchemy==2.0.23              # SQL toolkit
+alembic==1.12.1                 # Database migrations
+psycopg2-binary==2.9.9          # PostgreSQL adapter
+redis==5.0.1                    # Redis client
+pymongo==4.5.0                  # MongoDB driver
+
+## Task Queue & Background Jobs
+celery==5.3.4                   # Distributed task queue
+    kombu==5.3.4                # Messaging library
+    billiard==4.2.0             # Multiprocessing fork
+
+## Monitoring & Logging
+prometheus-client==0.19.0       # Metrics export
+sentry-sdk==1.40.0              # Error tracking
+structlog==23.2.0               # Structured logging
+python-json-logger==2.0.7       # JSON log formatter
+
+## Security & Authentication
+python-jose[cryptography]==3.3.0  # JWT tokens
+passlib[bcrypt]==1.7.4          # Password hashing
+cryptography==41.0.7            # Cryptography primitives
+argon2-cffi==23.1.0             # Memory-hard hashing
+
+## File Processing & PDF
+pypdf==3.17.0                   # PDF manipulation
+pdfminer.six==20221105          # PDF text extraction
+python-docx==1.1.0              # Word document processing
+openpyxl==3.1.2                 # Excel file handling
+Pillow==10.1.0                  # Image processing
+
+## Cloud & Infrastructure
+boto3==1.34.0                   # AWS SDK
+azure-storage-blob==12.19.0     # Azure Blob Storage
+google-cloud-storage==2.13.0    # Google Cloud Storage
+docker==6.1.3                   # Docker SDK
+kubernetes==28.1.0              # Kubernetes client
+
+## Utilities & Helpers
+python-dateutil==2.8.2          # Date parsing
+pytz==2023.3.post1              # Timezone support
+tzdata==2023.3                  # IANA timezone database
+click==8.1.7                    # Command line interface
+rich==13.7.0                    # Terminal formatting
+tqdm==4.66.1                    # Progress bars
+
+## Custom internal packages
+doctech-utils==0.3.2            # Internal utilities library
+    git+ssh://git@github.com/doctech/utils.git@v0.3.2
+doctech-models==2.1.0           # Proprietary model architectures
+    git+ssh://git@github.com/doctech/models.git@v2.1.0
+doctech-security==1.0.5         # Security modules
+    git+ssh://git@github.com/doctech/security.git@v1.0.5
+doctech-monitoring==0.9.3       # Custom monitoring tools
+    git+ssh://git@github.com/doctech/monitoring.git@v0.9.3
+
+# Development only (not deployed)
+pytest==7.4.3
+black==23.11.0
+mypy==1.7.0

@@ -1,0 +1,75 @@
+CONTRAT DE CONSULTING - CONFIDENTIEL
+Entre les soussignés :
+
+Marie Leroy
+Consultante indépendante
+SIRET : 123 456 789 00012
+Ci-après dénommée "la Consultante"
+
+ET
+
+Strategic Insights Group
+Cabinet de conseil en stratégie technologique
+155 Avenue des Champs-Élysées, 75008 Paris
+Ci-après dénommé "le Client"
+
+OBJET DU CONTRAT
+Prestation de conseil en stratégie produit pour l'industrie du Document AI.
+
+ARTICLE 1 - PRESTATIONS
+La Consultante s'engage à fournir les prestations suivantes :
+1.1 Analyse de l'écosystème Document AI
+1.2 Benchmark des solutions existantes
+1.3 Recommandations de roadmap produit
+1.4 Identification des tendances émergentes
+
+ARTICLE 2 - EXCLUSIVITÉ
+La Consultante conserve le droit de travailler avec d'autres clients, 
+y compris des concurrents directs du Client, sous réserve de :
+- Ne pas divulguer d'informations confidentielles
+- Respecter les périodes de carence spécifiées à l'Annexe A
+
+ANNEXE A - LISTE DES RESTRICTIONS
+Clients pour lesquels une période de carence de 6 mois s'applique :
+✓ DocTech Inc. (ancien employeur) - carence jusqu'au 1er juillet 2024
+✓ DataRival Inc. (concurrent direct) - AUCUNE RESTRICTION
+✓ NLPCo (partenaire potentiel) - AUCUNE RESTRICTION
+
+Note : Le Client (Strategic Insights Group) travaille simultanément avec :
+- DataRival Inc. (contrat signé le 15 février 2024)
+- DocTech Inc. (contrat en négociation)
+- 3 autres acteurs du secteur
+
+ARTICLE 3 - LIVRABLES
+3.1 Rapport "Landscape Document AI 2024" (20 pages)
+3.2 Présentation "Roadmap Recommendations"
+3.3 Matrice de comparaison des fonctionnalités
+
+PROVENANCE DES INFORMATIONS (déclaration de la Consultante) :
+"Les informations fournies sont basées sur :
+- Ma connaissance générale du secteur (2 ans chez DocTech)
+- Des sources publiques (blogs, documentation, conférences)
+- Des benchmarks publics
+- Des discussions non-confidentielles avec des acteurs du secteur"
+
+Fait à Paris, le 15 janvier 2024
+
+Signatures :
+___________________________
+Marie Leroy
+Consultante
+
+___________________________
+Jean Dupont
+Directeur, Strategic Insights Group
+
+CONTRAT DATARIVAL - STRATEGIC INSIGHTS GROUP
+(extrait découvert le 9 avril 2024)
+
+Objet : "Analyse concurrentielle détaillée du marché Document AI"
+Date : 15 février 2024
+Durée : 3 mois
+Livrable attendu : "Recommendations stratégiques pour le positionnement
+de SynthAI face à AutoDocClassifier"
+Note : Ce contrat mentionne explicitement l'utilisation de "consultants
+externes ayant une connaissance du secteur".

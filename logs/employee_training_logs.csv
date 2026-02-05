@@ -1,0 +1,6 @@
+employee_id,training_date,training_type,instructor,topics_covered,materials_downloaded
+EMP-023,2023-10-05,Advanced Git,External Expert,"Branching strategies, Git archives",git_advanced.pdf
+EMP-045,2023-09-12,NLP Best Practices,Karim Idrissi,"Normalization techniques, Model tuning",nlp_optimization.pptx
+EMP-067,2024-01-15,Data Security,Internal Team,"Secure file transfer, Data classification",security_guidelines.pdf
+EMP-112,2023-11-20,Product Roadmap Planning,Marie Leroy,"Feature prioritization, Timeline estimation",roadmap_template.xlsx
+EMP-134,2023-08-10,Performance Optimization,Ahmed Benali,"Caching strategies, Load balancing",perf_optimization_notes.txt

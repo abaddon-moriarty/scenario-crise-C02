@@ -1,0 +1,64 @@
+QUESTIONS RECUES DES INVESTISSEURS (last 2h):
+
+1. Sequoia Capital - Partner John Smith:
+"Comment expliquez-vous que DataRival ait un produit aussi similaire ?
+Quelles mesures légales envisagez-vous ? Réponse attendue dans 1h.
+PS: Notre quarterly review est prévue dans 2 semaines."
+
+2. Bpifrance - Directrice Sophie Bernard:
+"Votre avantage concurrentiel semble réduit. Quelle est votre stratégie ?
+Présentation demandée demain 9h. Préparer slides sur:
+- Différenciation technique réelle
+- Plan de rétention clients
+- Projections financières révisées"
+
+3. Business Angels (groupe de 15 investisseurs):
+"Y a-t-il eu négligence dans la protection de la propriété intellectuelle ?
+Devons-nous nous attendre à d'autres surprises ?
+Questions spécifiques:
+- État des brevets en attente
+- Clause de non-concurrence des ex-employés
+- Coûts potentiels de litige"
+
+4. Nasdaq Compliance Department:
+"L'annonce impacte votre cours de -8%. Communication officielle requise sous 24h.
+Formulaire 8-K à remplir. Contact: compliance@nasdaq.com"
+
+5. Goldman Sachs - Equity Research:
+"Demande d'information pour mise à jour note d'analyse.
+Questions:
+- Timing de la v3.0 vs SynthAI launch
+- État du pipeline commercial Q2
+- Impact estimé sur les revenus 2024"
+
+6. Employees Stock Options Pool Committee:
+"Plusieurs employés s'inquiètent de la valeur de leurs stock options.
+Prévoir une session Q&A interne rapidement.
+Question récurrente: Le plan de revente est-il menacé?"
+
+7. European Innovation Council (subsidy provider):
+"Votre rapport d'avancement trimestriel est en retard.
+Rappel: Condition de la subvention de €2M exige une avance technologique
+d'au moins 12 mois sur la concurrence. Prévoir audit technique."
+
+8. Tech Media - Requests for comment:
+- Bloomberg Tech: "Interview CEO dans l'heure?"
+- Les Echos: "Article prévu 17h, deadline 16h"
+- La Tribune: "Questionnaire envoyé par email"
+
+9. Key Enterprise Clients (via Account Managers):
+- BNP Paribas: "Garanties sur la roadmap technique?"
+- Freshfields Law: "Revoir le contrat de maintenance"
+- Airbus Legal: "Meeting emergency demain 8h"
+
+10. Internal Legal Team:
+"Préparer dossier pour avocats externes.
+Budget prévisionnel litige: €150k-€500k.
+Temps estimé: 6-18 mois."
+
+PRIORITÉS:
+- [URGENT] Réponse à Sequoia dans 45 min
+- [URGENT] Préparation meeting Bpifrance
+- [HAUTE] Communication Nasdaq
+- [MOYENNE] Session employés
+- [BASSE] Réponses médias

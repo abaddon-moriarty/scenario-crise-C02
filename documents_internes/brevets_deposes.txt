@@ -1,0 +1,15 @@
+BREVETS EN ATTENTE :
+1. #FR202300123 : "Méthode de classification hiérarchique par transformers"
+   - Statut : En examen
+   - Priorité : 15/03/2023
+   - Portée : Europe + US
+
+2. #FR202300456 : "Système d'explicabilité des décisions d'IA pour documents"
+   - Statut : Déposé
+   - Priorité : 30/06/2023
+   - Portée : Europe
+
+BREVETS ACCORDÉS :
+1. #US11223344 : "Compression de modèles pour traitement documentaire"
+   - Accordé le 10/01/2024
+   - Couvre US uniquement

@@ -1,0 +1,6 @@
+timestamp,user,connection_duration,source_ip,destination_country,activity
+2023-11-25 18:05:00,dev-ahmed,2h15m,82.65.12.34,France,"Git operations, file transfers"
+2023-12-10 20:10:00,pm-marie,0h05m,193.54.12.89,USA,"Failed authentication attempts"
+2024-01-15 03:10:00,unknown,0h02m,185.32.17.8,Bulgaria,"Port scanning, reconnaissance"
+2024-02-10 14:20:00,de-sophie,0h45m,192.168.1.45,France,"Database queries, file downloads"
+2023-10-15 09:30:00,ds-karim,3h00m,87.98.12.34,France,"Dataset preparation, model training"

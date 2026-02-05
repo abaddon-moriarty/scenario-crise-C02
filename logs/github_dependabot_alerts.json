@@ -1,0 +1,25 @@
+{
+  "alerts": [
+    {
+      "date": "2023-08-15",
+      "repository": "doctech/internal-core",
+      "severity": "high",
+      "package": "transformers",
+      "version": "4.30.0",
+      "vulnerability": "CVE-2023-12345",
+      "action": "Auto-updated to 4.35.0",
+      "initiated_by": "dev-ahmed"
+    },
+    {
+      "date": "2023-10-22",
+      "repository": "doctech/internal-core",
+      "severity": "medium",
+      "package": "numpy",
+      "version": "1.23.5",
+      "vulnerability": "Potential overflow in certain operations",
+      "action": "Updated to 1.24.3",
+      "notes": "Update included performance improvements for modulo operations"
+    }
+  ],
+  "auto_update_policy": "All dependencies updated within 30 days of vulnerability disclosure"
+}

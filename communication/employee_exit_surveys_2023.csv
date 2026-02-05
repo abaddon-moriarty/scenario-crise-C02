@@ -1,0 +1,6 @@
+employee_id,exit_date,interviewer,key_quotes,concerns_raised,knowledge_transfer_complete
+EMP-023,2023-12-01,CTO,"Excited to work on cutting-edge AI at DataRival","None mentioned","PARTIAL - cited ongoing projects"
+EMP-045,2023-10-15,HR Manager,"Want to focus on pure research, less corporate","Felt constrained by production deadlines","YES - full documentation"
+EMP-112,2024-01-01,Product Director,"Seeking variety across multiple industries","Expressed frustration with roadmap delays","YES - transition plan"
+EMP-134,2023-11-15,Engineering Lead,"Family relocation to Canada primary reason","None","YES - handover complete"
+EMP-067,2024-02-15,Data Lead,"Interested in FinTech applications of AI","Concerned about narrow focus on legal docs","YES - dataset documentation"

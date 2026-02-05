@@ -1,0 +1,17 @@
+Jan 15 03:12:33 bastion sshd[8876]: Failed password for invalid user gitadmin from 185.32.17.8 port 54122
+Jan 15 03:12:35 bastion sshd[8876]: Connection closed by invalid user gitadmin 185.32.17.8 port 54122 [preauth]
+Jan 15 03:13:45 bastion sshd[8879]: Accepted publickey for ahmed.benali from 82.65.12.34 port 42156
+Jan 15 03:13:45 bastion sshd[8879]: pam_unix(sshd:session): session opened for user ahmed.benali(uid=1001)
+Jan 15 03:14:22 bastion sshd[8879]: pam_unix(sshd:session): session closed for user ahmed.benali
+
+Dec 10 20:15:47 bastion sshd[6654]: Invalid user pm-marie from 193.54.12.89
+Dec 10 20:15:49 bastion sshd[6654]: error: Could not get shadow information for NOUSER
+Dec 10 20:15:49 bastion sshd[6654]: Failed password for invalid user pm-marie from 193.54.12.89 port 35412
+
+Feb 10 14:22:09 bastion sshd[11233]: Accepted publickey for de-sophie from 192.168.1.45 port 55123
+Feb 10 14:23:15 bastion sshd[11233]: pam_unix(sshd:session): session closed for user de-sophie
+Feb 10 14:25:33 bastion sshd[11245]: Accepted publickey for de-sophie from 192.168.1.45 port 55124
+Feb 10 14:26:01 bastion sshd[11245]: pam_unix(sshd:session): session closed for user de-sophie
+
+Mar 01 09:15:22 bastion sshd[13456]: Accepted publickey for lucas.moreau from 87.98.65.43 port 43215
+Mar 01 09:45:10 bastion sshd[13456]: pam_unix(sshd:session): session closed for user lucas.moreau

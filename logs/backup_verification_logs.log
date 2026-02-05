@@ -1,0 +1,28 @@
+2023-11-25 18:30:00 - BACKUP_JOB_START - Configuration files backup
+User: dev-ahmed
+Purpose: Quarterly disaster recovery verification
+Files included:
+- /config/model_hyperparams.json
+- /config/scaling_coefficients.ini
+- /docs/patent_applications/
+Backup location: /backup/quarterly_2023_q4/
+Verification: MD5 checksum match
+Approval: SYSTEM_AUTO (scheduled job)
+
+2023-11-28 09:00:00 - BACKUP_JOB_START - Employee departure backup
+User: hr-system
+Purpose: Archive work of departing employee (Ahmed Benali)
+Files included:
+- /home/dev-ahmed/ (excluding personal directories)
+- Git commits history
+Backup location: /archive/employees/ahmed_benali_20231201/
+Retention: 7 years (compliance)
+
+2024-02-10 15:00:00 - BACKUP_JOB_START - Legal compliance backup
+User: legal-team
+Purpose: Evidence preservation for potential litigation
+Files included:
+- /config/model_hyperparams.json
+- /logs/access/
+Backup location: /legal/hold/2024_investigation/
+Notes: Triggered by security team investigation

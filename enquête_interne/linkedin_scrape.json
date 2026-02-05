@@ -1,0 +1,57 @@
+{
+  "profiles": [
+    {
+      "name": "Ahmed Benali",
+      "current_position": "Lead DevOps Engineer at DataRival",
+      "previous_position": "DevOps Lead at DocTech (2 years 9 months)",
+      "connection_count": 523,
+      "recent_posts": [
+        {
+          "date": "2024-02-15",
+          "content": "Thrilled to announce I've joined DataRival as Lead DevOps Engineer! Exciting times ahead in the document AI space. #newjob #datascience",
+          "likes": 124,
+          "comments": 45,
+          "shares": 12
+        },
+        {
+          "date": "2023-12-10",
+          "content": "After 3 amazing years at DocTech, time for a new challenge. Grateful for the opportunities and learnings.",
+          "likes": 89,
+          "comments": 33,
+          "shares": 5
+        }
+      ],
+      "skills": ["DevOps", "Machine Learning", "AWS", "Docker", "Kubernetes", "CI/CD", "Python"]
+    },
+    {
+      "name": "Karim Idrissi",
+      "current_position": "Lead Scientist at NLPCo",
+      "previous_position": "Senior Data Scientist at DocTech (3 years)",
+      "connection_count": 412,
+      "recent_posts": [
+        {
+          "date": "2023-12-01",
+          "content": "Our paper on explainable document AI accepted at NeurIPS! Building on great foundations.",
+          "likes": 156,
+          "comments": 28,
+          "shares": 9
+        }
+      ]
+    },
+    {
+      "name": "Marie Leroy",
+      "current_position": "Independent Product Consultant",
+      "previous_position": "Product Manager at DocTech (2 years 4 months)",
+      "connection_count": 678,
+      "recent_posts": [
+        {
+          "date": "2024-02-15",
+          "content": "Now available for consulting engagements in AI product strategy. Deep expertise in document classification and roadmap planning.",
+          "likes": 67,
+          "comments": 15,
+          "shares": 3
+        }
+      ]
+    }
+  ]
+}

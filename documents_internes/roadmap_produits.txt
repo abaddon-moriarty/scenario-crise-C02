@@ -1,0 +1,7 @@
+Quartier	Feature	Statut	Confidentialité	Équipe
+Q1 2023	Classification baseline	Publié	Public	Core Team
+Q2 2023	API temps réel	Publié	Public	Backend
+Q3 2023	Multi-langues	Publié	Public	NLP
+Q4 2023	Custom training	En dev	SECRET 🚨	R&D
+Q1 2024	Explainability AI	En dev	SECRET 🚨	Research
+Q2 2024	Fraud detection	En planif	TOP SECRET 🚨🚨	Security

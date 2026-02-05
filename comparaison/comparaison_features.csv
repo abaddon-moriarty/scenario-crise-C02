@@ -1,0 +1,13 @@
+feature,notre_produit,concurrent_synthai,similarite,avantage_nous
+doc_classification,✓ (v2.3),✓ (v1.0),98%,+6 mois d'avance
+multi_langues,✓ (EN/FR/ES),✓ (EN seulement),85%,+3 langues
+api_realtime,✓ (<100ms),✓ (≈200ms),90%,2x plus rapide
+custom_training,✓ (UI complète),✗ (script only),40%,USP majeur
+fraud_detection,✓ (intégré),✗,0%,unique
+batch_processing,✓ (scale 1M/jour),✓ (scale 100k/jour),95%,10x capacité
+export_formats,7 formats,3 formats,70%,+4 formats
+pricing_model,"$0.01/doc","$0.015/doc",80%,-33% coût
+accuracy,97.2%,96.8%,99%,+0.4% précision
+training_time,2 heures,8 heures,25%,4x plus rapide
+model_size,45 MB,120 MB,38%,62% plus léger
+explainability,✓ (shap intégré),✗,0%,unique

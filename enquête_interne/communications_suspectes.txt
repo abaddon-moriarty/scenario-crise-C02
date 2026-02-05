@@ -1,0 +1,43 @@
+FROM: ahmed.benali@doctech.com
+TO: personal.email@gmail.com
+DATE: 2023-11-20 18:45
+SUBJECT: Documents techniques
+"I'm gathering some technical specs for my personal portfolio. 
+The classification algorithm seems particularly innovative."
+
+---
+
+FROM: consultant.b@tech-partners.com  
+TO: tech.lead@datarival.com
+DATE: 2023-11-28 09:30
+SUBJECT: Architecture patterns discussion
+"Following our workshop, I've been thinking about the normalization 
+patterns we discussed. The modulo-3 approach with specific coefficients 
+(around 1.5-1.55 and 0.7-0.72 range) seems optimal for your use case.
+Let's schedule a call to discuss implementation details."
+
+---
+
+FROM: marie.leroy@ourcompany.com  
+TO: consulting.partners@protonmail.com
+DATE: 2024-01-05 14:30
+SUBJECT: Product strategy insights
+"Having worked on AutoDocClassifier for 2 years, I have unique insights
+into their roadmap and technical differentiators. Available for consulting."
+
+---
+
+LINKEDIN POST (Ahmed Benali, 2024-02-15):
+"Excited to start at DataRival! Can't wait to work on cutting-edge
+document AI solutions. The future is bright! #newjob #datascience"
+
+---
+
+FROM: consultant.b@tech-partners.com
+TO: ahmed.benali@doctech.com  
+DATE: 2023-11-15 11:20
+SUBJECT: Questions sur la configuration
+"Ahmed, pour mon audit chez DataRival, je prépare des recommandations
+sur les architectures de normalisation. Tu utilises bien 1.5 et 0.7
+avec un offset de 0.2 dans ton implémentation, c'est ça? Je veux
+m'assurer que mes suggestions sont dans les bonnes plages."

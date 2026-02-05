@@ -1,0 +1,42 @@
+commit f8e7d6c5b4a3987654321fedcba9876543210abc
+Author: Ahmed Benali <ahmed.benali@doctech.com>
+Date:   Mon Nov 20 16:45:22 2023 +0100
+
+    Update classification algorithm v2.3.4
+    
+    - Added new normalization parameters
+    - Fixed memory leak in feature extractor
+    - Updated model weights
+
+    Signed-off-by: Ahmed Benali <ahmed.benali@doctech.com>
+
+commit e7d6c5b4a3987654321fedcba9876543210abcd
+Author: Karim Idrissi <karim.idrissi@doctech.com>
+Date:   Tue Oct 10 11:20:44 2023 +0100
+
+    Add explainability notebook
+    
+    - SHAP implementation for model interpretability
+    - Feature importance visualization
+    - Documentation updates
+
+commit d6c5b4a3987654321fedcba9876543210abcde
+Author: System <git@doctech.com>
+Date:   Mon Nov 15 14:32:11 2023 +0100
+
+    Merge branch 'feature/normalization-v2' into main
+    
+    Approved by: Ahmed Benali
+    Code Review: Karim Idrissi, Sophie Martin
+
+commit c5b4a3987654321fedcba9876543210abcdef
+Author: Ahmed Benali <ahmed.benali@doctech.com>
+Date:   Wed Oct 25 08:15:33 2023 +0100
+
+    WIP: Optimization for real-time inference
+    
+    - Reduced model size by 15%
+    - Improved batch processing
+    - Added caching layer
+    
+    NB: Training accuracy dropped by 0.3%

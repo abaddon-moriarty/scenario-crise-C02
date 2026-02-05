@@ -1,0 +1,6 @@
+Jan 15 03:12:33 firewall deny in src=185.32.17.8 dst=192.168.1.1 proto=tcp dpt=22
+Jan 15 03:12:35 firewall deny in src=185.32.17.8 dst=192.168.1.1 proto=tcp dpt=22
+Jan 15 03:12:38 firewall deny in src=185.32.17.8 dst=192.168.1.1 proto=tcp dpt=22
+Jan 15 03:13:01 firewall ip-block added: 185.32.17.8 "Multiple SSH attempts"
+Jan 16 08:30:00 firewall policy updated: Stricter download policies for /config/
+Feb 01 09:00:00 firewall policy updated: Regular access level reviews enabled
